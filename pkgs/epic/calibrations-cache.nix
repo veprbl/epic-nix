@@ -34,7 +34,7 @@ stdenv.mkDerivation {
 
   outputHashAlgo = "sha256";
   outputHashMode = "recursive";
-  outputHash = "sha256-+yQGrU7IluXeZEf7psjroTt8mvL7EQRg5gqOICj0pPI=";
+  outputHash = "sha256-lDJ51VSivGLtHMVstyab/r7t5ye/Vv0O3d7t2uJdtbM=";
 
   meta = with lib; {
     description = "Pre-downloaded calibration files for the EPIC detector";

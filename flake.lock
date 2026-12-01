@@ -118,16 +118,16 @@
     "epic-calibrations-cache-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1793543790,
-        "narHash": "sha256-ffS1JPm26ROtBtbgLTSycFe49XIXrGdsCB7Vmv3AIUc=",
+        "lastModified": 1795959438,
+        "narHash": "sha256-ggkdCJBpFhfThPqlrIpwDM7gCaezBPb8SEGETu4Dsp0=",
         "owner": "eic",
         "repo": "epic",
-        "rev": "ec774d8fa33f02ec24fb5aa867c236af13b1f78a",
+        "rev": "15737ff6c0ad6e78cd2da8882892c134c351f5c4",
         "type": "github"
       },
       "original": {
         "owner": "eic",
-        "ref": "26.11.0",
+        "ref": "26.12.0",
         "repo": "epic",
         "type": "github"
       }
@@ -135,16 +135,16 @@
     "epic-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1793543790,
-        "narHash": "sha256-ffS1JPm26ROtBtbgLTSycFe49XIXrGdsCB7Vmv3AIUc=",
+        "lastModified": 1795959438,
+        "narHash": "sha256-ggkdCJBpFhfThPqlrIpwDM7gCaezBPb8SEGETu4Dsp0=",
         "owner": "eic",
         "repo": "epic",
-        "rev": "ec774d8fa33f02ec24fb5aa867c236af13b1f78a",
+        "rev": "15737ff6c0ad6e78cd2da8882892c134c351f5c4",
         "type": "github"
       },
       "original": {
         "owner": "eic",
-        "ref": "26.11.0",
+        "ref": "26.12.0",
         "repo": "epic",
         "type": "github"
       }
