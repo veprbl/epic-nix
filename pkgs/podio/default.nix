@@ -21,7 +21,7 @@ in
 
 stdenv.mkDerivation rec {
   pname = "podio";
-  version = "01-08.${podio-src.shortRev or "dirty"}";
+  version = "01-10.${podio-src.shortRev or "dirty"}";
 
   src = podio-src;
 
@@ -55,7 +55,9 @@ stdenv.mkDerivation rec {
     patchShebangs --host python/podio_class_generator.py
 
     # https://github.com/AIDASoft/podio/commit/8320d6ea2acf2467c4c05ee1f8b0a062af9829cb
-    sed -i src/rootUtils.h -e '1i#include <sstream>'
+    if ! grep -q 'include <sstream>' src/rootUtils.h; then
+      sed -i src/rootUtils.h -e '1i#include <sstream>'
+    fi
   '' + lib.optionalString stdenv.isDarwin ''
     substituteInPlace cmake/podioBuild.cmake \
       --replace 'set(CMAKE_INSTALL_NAME_DIR "@rpath")' "" \

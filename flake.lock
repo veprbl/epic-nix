@@ -318,16 +318,16 @@
     "podio-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1787920190,
-        "narHash": "sha256-+yoQ7oPaZIsjGw4H+ZEyGxZEm8fAGknK7F3H5MO0rmQ=",
+        "lastModified": 1794992787,
+        "narHash": "sha256-JdeFw2hM8fW+4GnHLh35GaBPVJw88gMnKkoOncaI2KY=",
         "owner": "AIDASoft",
         "repo": "podio",
-        "rev": "3084d492613576f8810d2ee14d81ea3de17d6b82",
+        "rev": "dc41d36501be20768268481245387087c8eb6ca1",
         "type": "github"
       },
       "original": {
         "owner": "AIDASoft",
-        "ref": "v01-08",
+        "ref": "v01-10",
         "repo": "podio",
         "type": "github"
       }
