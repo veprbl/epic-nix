@@ -33,6 +33,8 @@ stdenv.mkDerivation rec {
 
   src = eicrecon-src;
 
+  patches = [ ./3276.patch ];
+
   postPatch = ''
     substituteInPlace CMakeLists.txt \
       --replace-warn 'set(algorithms_VERSION_MIN 1.0.0)' 'set(algorithms_VERSION_MIN 2.0.0)'
