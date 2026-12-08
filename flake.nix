@@ -74,7 +74,7 @@
     flake = false;
   };
   inputs.podio-src = {
-    url = "github:AIDASoft/podio/v01-08";
+    url = "github:AIDASoft/podio/v01-10";
     flake = false;
   };
   inputs.npsim-src = {
