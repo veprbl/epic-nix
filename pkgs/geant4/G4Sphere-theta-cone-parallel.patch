@@ -1,0 +1,31 @@
+Backport to 11.4.1 of the upstream fix "G4Sphere: fix theta-cone-parallel bug"
+(ignore theta-cone roots behind the starting point in DistanceToOut)
+
+diff --git a/source/geometry/solids/CSG/src/G4Sphere.cc b/source/geometry/solids/CSG/src/G4Sphere.cc
+index 4394512..5e76927 100644
+--- a/source/geometry/solids/CSG/src/G4Sphere.cc
++++ b/source/geometry/solids/CSG/src/G4Sphere.cc
+@@ -1917,8 +1917,12 @@ G4double G4Sphere::DistanceToOut( const G4ThreeVector& p,
+                 return snxt = 0.;
+               }
+             }
+-            stheta    = -0.5*dist2STheta/t2;
+-            sidetheta = kSTheta;
++            sd = -0.5*dist2STheta/t2;
++            if( sd >= 0. )  // ignore root behind the starting point
++            {
++              stheta    = sd;
++              sidetheta = kSTheta;
++            }
+           }
+         }      // 2nd order equation, 1st root of fSTheta cone,
+         else   // 2nd if 1st root -ve
+@@ -2052,7 +2056,7 @@ G4double G4Sphere::DistanceToOut( const G4ThreeVector& p,
+             }
+             sd = -0.5*dist2ETheta/t2;
+ 
+-            if( sd < stheta )
++            if( (sd >= 0.) && (sd < stheta) )  // ignore root behind the start
+             {
+               stheta    = sd;
+               sidetheta = kETheta;

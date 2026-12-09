@@ -64,6 +64,10 @@ final: prev: with final; {
   }).overrideAttrs (prev: rec {
     version = "11.4.1";
     src = geant4-src;
+    patches = prev.patches or [] ++ [
+      ./pkgs/geant4/G4Sphere-theta-cone-parallel.patch
+      ./pkgs/geant4/G4Cons-distancetoin-cancellation.patch
+    ];
     cmakeFlags = prev.cmakeFlags ++ [
       "-DCMAKE_CXX_STANDARD=20"
       "-DGEANT4_BUILD_TLS_MODEL=global-dynamic"
