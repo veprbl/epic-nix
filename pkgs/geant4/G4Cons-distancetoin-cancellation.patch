@@ -1,0 +1,19 @@
+Backport of the G4Cons::DistanceToIn cancellation fix from Geant4 11.5.0.
+For a track nearly parallel to the outer cone surface, -b + sqrt(d)
+rounds to 0, so the track gets stuck on the boundary (GeomNav0003).
+
+diff --git a/source/geometry/solids/CSG/src/G4Cons.cc b/source/geometry/solids/CSG/src/G4Cons.cc
+index ce2ced4..a272167 100644
+--- a/source/geometry/solids/CSG/src/G4Cons.cc
++++ b/source/geometry/solids/CSG/src/G4Cons.cc
+@@ -820,7 +820,9 @@ G4double G4Cons::DistanceToIn( const G4ThreeVector& p,
+           {
+             if ( c <= 0 ) // second >=0
+             {
+-              sd = -b + std::sqrt(d) ;
++              // Avoid cancellation when the positive root is close to zero.
++              //
++              sd = (b > 0.) ? c/(-b - std::sqrt(d)) : -b + std::sqrt(d) ;
+               if((sd<0.0) && (sd>-halfRadTolerance)) { sd = 0.0; }
+             }
+             else  // both negative, travel away
