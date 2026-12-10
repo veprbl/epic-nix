@@ -29,9 +29,11 @@
 
 stdenv.mkDerivation rec {
   pname = "EICrecon";
-  version = "1.43.0-${eicrecon-src.shortRev or "dirty"}";
+  version = "1.44.0-${eicrecon-src.shortRev or "dirty"}";
 
   src = eicrecon-src;
+
+  patches = [ ./3276.patch ];
 
   postPatch = ''
     substituteInPlace CMakeLists.txt \

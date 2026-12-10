@@ -101,16 +101,16 @@
     "eicrecon-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1793473889,
-        "narHash": "sha256-uAFHuY8ap9ewkD1QsCwdKIBHhCwSXPtpo+jYYzV7BG4=",
+        "lastModified": 1795793794,
+        "narHash": "sha256-dZZNmIrICfUJzqtsiEj3AoKWvWOmelnD/q0n/m2kBFs=",
         "owner": "eic",
         "repo": "EICrecon",
-        "rev": "f5092108e1358ab48f4f46d9f17e207d2d115f16",
+        "rev": "7c5e0f8814796ef3c8254e11abf69485e42ad57b",
         "type": "github"
       },
       "original": {
         "owner": "eic",
-        "ref": "v1.43.0",
+        "ref": "v1.44.0",
         "repo": "EICrecon",
         "type": "github"
       }
