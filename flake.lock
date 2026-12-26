@@ -3,14 +3,14 @@
     "acts-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1781279098,
-        "narHash": "sha256-ZQ7yc1T3o4WhqU5uOXp1bwNVCt9W+iL4JEL/+JIc7ZA=",
+        "lastModified": 1794038955,
+        "narHash": "sha256-TiGjVyFHFkDnbNbN5AOsFn07wyKpT4oEMUPRtUW8aT8=",
         "type": "tarball",
-        "url": "https://github.com/acts-project/acts/archive/refs/tags/v46.8.1.tar.gz"
+        "url": "https://github.com/acts-project/acts/archive/refs/tags/v48.5.0.tar.gz"
       },
       "original": {
         "type": "tarball",
-        "url": "https://github.com/acts-project/acts/archive/refs/tags/v46.8.1.tar.gz"
+        "url": "https://github.com/acts-project/acts/archive/refs/tags/v48.5.0.tar.gz"
       }
     },
     "algorithms-src": {
