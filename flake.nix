@@ -82,7 +82,7 @@
     flake = false;
   };
   inputs.timeframebuilder-src = {
-    url = "github:eic/TimeframeBuilder/v0.9.1";
+    url = "github:eic/TimeframeBuilder/v0.9.3";
     flake = false;
   };
 

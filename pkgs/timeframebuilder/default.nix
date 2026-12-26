@@ -12,7 +12,7 @@
 
 stdenv.mkDerivation rec {
   pname = "timeframebuilder";
-  version = "0.9.1";
+  version = "0.9.3";
 
   src = timeframebuilder-src;
 
