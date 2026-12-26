@@ -14,7 +14,7 @@
     flake = false;
   };
   inputs.algorithms-src = {
-    url = "github:eic/algorithms/v2.1.0";
+    url = "github:eic/algorithms/v2.3.0";
     flake = false;
   };
   inputs.dd4hep-src = {
