@@ -219,16 +219,16 @@
     "irt2-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1790978825,
-        "narHash": "sha256-hq5LqY1bEk0N84i+Fq6CjPOrTACBsEw+YApr4K4Cb8Y=",
+        "lastModified": 1795639514,
+        "narHash": "sha256-Lkw8FYv7NHF65Lh83y3U7p3kgaTj0VbWmszLXlxTjJk=",
         "owner": "eic",
         "repo": "irt",
-        "rev": "1479e6079cbe79f02afcbaba3b70be358c1962e7",
+        "rev": "43f70d60a8e5dbf74a2c4b4d4642d2fde0cf2423",
         "type": "github"
       },
       "original": {
         "owner": "eic",
-        "ref": "v2.2.3",
+        "ref": "v2.3.1",
         "repo": "irt",
         "type": "github"
       }
