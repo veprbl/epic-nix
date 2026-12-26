@@ -301,16 +301,16 @@
     "osg-ca-certs-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1794610325,
-        "narHash": "sha256-Gk/lDRYcmKFKSHJP+AU3074r+woB/Liue/caSxADlKE=",
+        "lastModified": 1796671182,
+        "narHash": "sha256-1kicQqTZBj/IlLIHROcqnZ2eAvoPXk8zeJrVPJnG0xM=",
         "owner": "opensciencegrid",
         "repo": "osg-certificates",
-        "rev": "ef93c02ace5b87230701ed74ae9ea56fe2e41ae6",
+        "rev": "dfd3b73c720b760d3cced7a8bb58d1cc90ba14d8",
         "type": "github"
       },
       "original": {
         "owner": "opensciencegrid",
-        "ref": "v1.148.igtf.1.148",
+        "ref": "v1.149.igtf.1.149",
         "repo": "osg-certificates",
         "type": "github"
       }

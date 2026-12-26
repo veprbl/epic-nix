@@ -66,7 +66,7 @@
     flake = false;
   };
   inputs.osg-ca-certs-src = {
-    url = "github:opensciencegrid/osg-certificates/v1.148.igtf.1.148";
+    url = "github:opensciencegrid/osg-certificates/v1.149.igtf.1.149";
     flake = false;
   };
   inputs.letsencrypt-certificates-src = {

@@ -10,13 +10,13 @@
 
 let
   igtfSrc = fetchurl {
-    url = "https://dist.eugridpma.info/distribution/igtf/1.148/igtf-policy-installation-bundle-1.148.tar.gz";
-    sha256 = "0qm22gzdx9hi1g0a0jp28q4084j7bdhll3pplc84q47wihzgkpyd";
+    url = "https://dist.eugridpma.info/distribution/igtf/1.149/igtf-policy-installation-bundle-1.149.tar.gz";
+    sha256 = "1ca714yf707kcgsc079dzcgfgbjphy042y3x1ckcmw27hgkawgsg";
   };
 in
 stdenv.mkDerivation rec {
   pname = "osg-ca-certs";
-  version = "1.148";
+  version = "1.149";
 
   src = osg-ca-certs-src;
 
