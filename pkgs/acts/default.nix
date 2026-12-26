@@ -1,6 +1,5 @@
 { lib
 , stdenv
-, fetchFromGitHub
 , acts-src
 , boost
 , cmake
@@ -16,9 +15,14 @@
 
 stdenv.mkDerivation (self: with self; {
   pname = "acts";
-  version = "46.8.1.${acts-src.shortRev or "dirty"}";
+  version = "49.1.0.${acts-src.shortRev or "dirty"}";
 
   src = acts-src;
+
+  patches = [
+    ./geant4-interface-cxx-standard.patch
+    ./jsonio-libcxx-char_traits.patch
+  ];
 
   postPatch = ''
     if [ -f cmake/ActsCodegen.cmake ]; then
@@ -58,14 +62,8 @@ stdenv.mkDerivation (self: with self; {
     onetbb
   ];
 
-  dfelibs = fetchFromGitHub {
-    owner = "acts-project";
-    repo = "dfelibs";
-    rev = "refs/tags/v20200416";
-    hash = "sha256-05SyOw15QzEBbpyhU9er0rr4i5PCWKjBIedfTl55gGk=";
-  };
-
   cmakeFlags = [
+    "-DCMAKE_CXX_STANDARD=23"
     "-DACTS_BUILD_EXAMPLES=ON"
     "-DACTS_BUILD_PLUGIN_DD4HEP=ON"
     "-DACTS_BUILD_PLUGIN_JSON=ON"
@@ -73,13 +71,13 @@ stdenv.mkDerivation (self: with self; {
     "-DACTS_BUILD_EXAMPLES_DD4HEP=ON"
     "-DACTS_BUILD_EXAMPLES_GEANT4=ON"
     "-DACTS_BUILD_EXAMPLES_PYTHON_BINDINGS=ON"
+    "-DACTS_BUILD_PYTHON_BINDINGS=ON"
     "-DACTS_BUILD_EXAMPLES_ROOT=ON"
     "-DACTS_USE_SYSTEM_BOOST=ON"
     "-DACTS_USE_SYSTEM_EIGEN3=ON"
     "-DACTS_USE_SYSTEM_NLOHMANN_JSON=ON"
     "-DACTS_USE_SYSTEM_PYBIND11=ON"
     "-DACTS_USE_SYSTEM_LIBS=ON"
-    "-DFETCHCONTENT_SOURCE_DIR_DFELIBS=${dfelibs}"
     "-DPython_FIND_FRAMEWORK=NEVER" # fix for missing sandboxing on GitHub actions
   ];
 
