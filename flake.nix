@@ -58,7 +58,7 @@
     flake = false;
   };
   inputs.irt2-src = {
-    url = "github:eic/irt/v2.2.3";
+    url = "github:eic/irt/v2.3.1";
     flake = false;
   };
   inputs.jana2-src = {
