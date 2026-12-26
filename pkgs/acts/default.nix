@@ -16,9 +16,13 @@
 
 stdenv.mkDerivation (self: with self; {
   pname = "acts";
-  version = "46.8.1.${acts-src.shortRev or "dirty"}";
+  version = "48.5.0.${acts-src.shortRev or "dirty"}";
 
   src = acts-src;
+
+  patches = [
+    ./jsonio-libcxx-char_traits.patch
+  ];
 
   postPatch = ''
     if [ -f cmake/ActsCodegen.cmake ]; then
@@ -73,6 +77,7 @@ stdenv.mkDerivation (self: with self; {
     "-DACTS_BUILD_EXAMPLES_DD4HEP=ON"
     "-DACTS_BUILD_EXAMPLES_GEANT4=ON"
     "-DACTS_BUILD_EXAMPLES_PYTHON_BINDINGS=ON"
+    "-DACTS_BUILD_PYTHON_BINDINGS=ON"
     "-DACTS_BUILD_EXAMPLES_ROOT=ON"
     "-DACTS_USE_SYSTEM_BOOST=ON"
     "-DACTS_USE_SYSTEM_EIGEN3=ON"
