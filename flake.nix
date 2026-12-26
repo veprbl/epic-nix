@@ -78,7 +78,7 @@
     flake = false;
   };
   inputs.npsim-src = {
-    url = "github:eic/npsim/v1.9.0";
+    url = "github:eic/npsim/v1.10.0";
     flake = false;
   };
   inputs.timeframebuilder-src = {
