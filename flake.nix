@@ -10,7 +10,7 @@
 
   # define source repositories as flake inputs to enable overrides from CLI
   inputs.acts-src = {
-    url = "https://github.com/acts-project/acts/archive/refs/tags/v46.8.1.tar.gz";
+    url = "https://github.com/acts-project/acts/archive/refs/tags/v49.1.0.tar.gz";
     flake = false;
   };
   inputs.algorithms-src = {

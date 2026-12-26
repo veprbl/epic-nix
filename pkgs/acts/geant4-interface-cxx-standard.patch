@@ -1,0 +1,25 @@
+Fix DDG4 plugin C++ standard:
+
+Geant4::Interface (created by DD4hep) carries -std=c++20 in its
+INTERFACE_COMPILE_OPTIONS, which overrides the project's C++23.
+Strip the flag after find_package(DD4hep).
+
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -540,6 +540,16 @@
+         CONFIG
+         COMPONENTS DDCore DDDetectors
+     )
++    if(TARGET Geant4::Interface)
++        # Geant4's recommended flags carry -std=c++20, which would override
++        # this project's C++23 requirement when appended to the command line.
++        get_target_property(_g4_compile_opts Geant4::Interface INTERFACE_COMPILE_OPTIONS)
++        if(_g4_compile_opts)
++            list(REMOVE_ITEM _g4_compile_opts "-std=c++20")
++            set_target_properties(Geant4::Interface PROPERTIES
++                INTERFACE_COMPILE_OPTIONS "${_g4_compile_opts}")
++        endif()
++    endif()
+ endif()
+ if(ACTS_BUILD_PLUGIN_GBL)
+     if(ACTS_USE_SYSTEM_GBL)
