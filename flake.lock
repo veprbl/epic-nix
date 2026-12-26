@@ -284,16 +284,16 @@
     "npsim-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1788873844,
-        "narHash": "sha256-0Fn2nXJYqo6Estum6DXXdovfbHaeUpxtGSH73w3zAn4=",
+        "lastModified": 1797188237,
+        "narHash": "sha256-gIo/Wz4bzoMK2JNVSIMXFpYMCj14Xfxa9E5fBQ9/7e0=",
         "owner": "eic",
         "repo": "npsim",
-        "rev": "da5057a2f42388d8f35f1e59f2733079f1e9a074",
+        "rev": "21ac7944249f25e483c899b06771ee90f73d8860",
         "type": "github"
       },
       "original": {
         "owner": "eic",
-        "ref": "v1.9.0",
+        "ref": "v1.10.0",
         "repo": "npsim",
         "type": "github"
       }
