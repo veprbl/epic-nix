@@ -67,16 +67,16 @@
     "edm4hep-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1788523453,
-        "narHash": "sha256-qPKQlrhHvJTCyUAeSGueMC7dZjigptX3bF2whjEun+A=",
+        "lastModified": 1795625256,
+        "narHash": "sha256-J28BT/aX/kPP0YmPBBHqEJgYwXsEcY+RIQoUY15Bi+k=",
         "owner": "key4hep",
         "repo": "EDM4hep",
-        "rev": "d9d2c143bb1b917126c39e099f7c5592bfaa41e7",
+        "rev": "a62cb3508567c837a5b936c23197642ad9ade665",
         "type": "github"
       },
       "original": {
         "owner": "key4hep",
-        "ref": "v01-01-01",
+        "ref": "v01-03-01",
         "repo": "EDM4hep",
         "type": "github"
       }
