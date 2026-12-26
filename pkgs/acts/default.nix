@@ -16,9 +16,13 @@
 
 stdenv.mkDerivation (self: with self; {
   pname = "acts";
-  version = "46.8.1.${acts-src.shortRev or "dirty"}";
+  version = "49.1.0.${acts-src.shortRev or "dirty"}";
 
   src = acts-src;
+
+  patches = [
+    ./geant4-interface-cxx-standard.patch
+  ];
 
   postPatch = ''
     if [ -f cmake/ActsCodegen.cmake ]; then
@@ -66,6 +70,7 @@ stdenv.mkDerivation (self: with self; {
   };
 
   cmakeFlags = [
+    "-DCMAKE_CXX_STANDARD=23"
     "-DACTS_BUILD_EXAMPLES=ON"
     "-DACTS_BUILD_PLUGIN_DD4HEP=ON"
     "-DACTS_BUILD_PLUGIN_JSON=ON"
@@ -73,6 +78,7 @@ stdenv.mkDerivation (self: with self; {
     "-DACTS_BUILD_EXAMPLES_DD4HEP=ON"
     "-DACTS_BUILD_EXAMPLES_GEANT4=ON"
     "-DACTS_BUILD_EXAMPLES_PYTHON_BINDINGS=ON"
+    "-DACTS_BUILD_PYTHON_BINDINGS=ON"
     "-DACTS_BUILD_EXAMPLES_ROOT=ON"
     "-DACTS_USE_SYSTEM_BOOST=ON"
     "-DACTS_USE_SYSTEM_EIGEN3=ON"
