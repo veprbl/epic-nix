@@ -16,16 +16,16 @@
     "algorithms-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1793217562,
-        "narHash": "sha256-gBT63MWj1BaHz2iq1cbrJbUp5g+hbMY8m9VtpSA6nWY=",
+        "lastModified": 1796343071,
+        "narHash": "sha256-3QQdtp98WLjHsbGbAHgSbe9308e44Bdx0v3fQbjut34=",
         "owner": "eic",
         "repo": "algorithms",
-        "rev": "26209385b3eac5176a7410793f607eba6d24586d",
+        "rev": "bfc3103b7a9941139ab1fceda74136a77bee5992",
         "type": "github"
       },
       "original": {
         "owner": "eic",
-        "ref": "v2.1.0",
+        "ref": "v2.3.0",
         "repo": "algorithms",
         "type": "github"
       }
