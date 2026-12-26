@@ -376,16 +376,16 @@
     "timeframebuilder-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1784747410,
-        "narHash": "sha256-OSVVCnysWFBm8x0OpULxoQH+KBUnMsTuBfN7jaDIORA=",
+        "lastModified": 1796119584,
+        "narHash": "sha256-cQbYjgFsIwRWsDevzJtW6cTc2XFnzysKCbjZbqw165Y=",
         "owner": "eic",
         "repo": "TimeframeBuilder",
-        "rev": "eb697d3f06b82d7a47a58ec43f64ac093f78606f",
+        "rev": "2f28a22ab69128fd7db6c1ffdded0ffa79089c5e",
         "type": "github"
       },
       "original": {
         "owner": "eic",
-        "ref": "v0.9.1",
+        "ref": "v0.9.3",
         "repo": "TimeframeBuilder",
         "type": "github"
       }
