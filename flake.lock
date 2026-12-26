@@ -236,16 +236,16 @@
     "jana2-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1783460669,
-        "narHash": "sha256-EeUEyfoHRpOyFZ149u2NpYm3Mkq1XR88GYOQLAYJxWg=",
+        "lastModified": 1787594259,
+        "narHash": "sha256-Oztvgn64xpNV8mDUASVw7p69joZz6AOkAU8R3qR11PI=",
         "owner": "JeffersonLab",
         "repo": "JANA2",
-        "rev": "c422ba4a90673dbaaa88fd305dad21571602574c",
+        "rev": "dc56dab0216cc1864ed9ee30dde06a34383c926f",
         "type": "github"
       },
       "original": {
         "owner": "JeffersonLab",
-        "ref": "v2026.03.00",
+        "ref": "v2026.03.01",
         "repo": "JANA2",
         "type": "github"
       }
