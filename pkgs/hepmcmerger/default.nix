@@ -8,7 +8,7 @@
 
 stdenv.mkDerivation rec {
   pname = "hepmcmerger";
-  version = "2.3.0-${hepmcmerger-src.shortRev or "dirty"}";
+  version = "2.4.0-${hepmcmerger-src.shortRev or "dirty"}";
 
   src = hepmcmerger-src;
 
