@@ -67,6 +67,7 @@ final: prev: with final; {
     patches = prev.patches or [] ++ [
       ./pkgs/geant4/G4Sphere-theta-cone-parallel.patch
       ./pkgs/geant4/G4Cons-distancetoin-cancellation.patch
+      ./pkgs/geant4/G4IonTable-multimap-lower-bound.patch
     ];
     cmakeFlags = prev.cmakeFlags ++ [
       "-DCMAKE_CXX_STANDARD=20"
