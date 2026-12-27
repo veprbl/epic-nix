@@ -17,6 +17,10 @@ stdenv.mkDerivation rec {
 
   src = jana2-src;
 
+  patches = [
+    ./0001-jexception-include-exception.patch
+  ];
+
   postPatch = ''
     substituteInPlace src/libraries/JANA/CLI/JSignalHandler.cc \
       --replace-warn "ss << g_app->GetComponentSummary() << std::endl;" ""
