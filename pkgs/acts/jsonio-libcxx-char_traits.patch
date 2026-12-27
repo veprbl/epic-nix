@@ -1,0 +1,21 @@
+Fix ActsPluginJson build with libc++ (macOS):
+
+nlohmann::json::from_cbor on a std::span<const std::byte> instantiates
+nlohmann::detail::char_traits<std::byte>, which derives from
+std::char_traits<std::byte> — a specialization libc++ does not define.
+Iterate through char pointers instead; char_traits<char> is always
+defined. Same payload, same parser, portable across libstdc++/libc++.
+
+--- a/Plugins/Json/src/detail/JsonIo.cpp
++++ b/Plugins/Json/src/detail/JsonIo.cpp
+@@ -194,8 +194,9 @@
+   try {
+     if (isText) {
+       return nlohmann::json::parse(asStringView(data));
+     }
+-    return nlohmann::json::from_cbor(data);
++    const char* first = reinterpret_cast<const char*>(data.data());
++    return nlohmann::json::from_cbor(first, first + data.size());
+   } catch (const nlohmann::json::exception& e) {
+     throw std::runtime_error(std::format(
+         "Failed to decode {} payload from '{}'{}: {}", isText ? "JSON" : "CBOR",
