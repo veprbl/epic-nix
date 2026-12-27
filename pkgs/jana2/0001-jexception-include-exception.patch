@@ -1,0 +1,16 @@
+Add missing <exception> include:
+
+JException.h declares a std::exception_ptr member but never includes
+<exception>; libstdc++ pulls it in transitively, libc++ does not,
+breaking the darwin build of consumers (EICrecon).
+
+--- a/src/libraries/JANA/JException.h
++++ b/src/libraries/JANA/JException.h
+@@ -5,6 +5,7 @@
+ #pragma once
+ 
+ #include <JANA/Utils/JBacktrace.h>
++#include <exception>
+ #include <sstream> // This is only here in order to not break halld_recon
+ #include <string>
+ 
