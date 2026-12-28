@@ -16,12 +16,13 @@
 
 stdenv.mkDerivation (self: with self; {
   pname = "acts";
-  version = "48.5.0.${acts-src.shortRev or "dirty"}";
+  version = "49.1.0.${acts-src.shortRev or "dirty"}";
 
   src = acts-src;
 
   patches = [
     ./jsonio-libcxx-char_traits.patch
+    ./geant4-interface-cxx-standard.patch
   ];
 
   postPatch = ''
@@ -62,13 +63,6 @@ stdenv.mkDerivation (self: with self; {
     onetbb
   ];
 
-  dfelibs = fetchFromGitHub {
-    owner = "acts-project";
-    repo = "dfelibs";
-    rev = "refs/tags/v20200416";
-    hash = "sha256-05SyOw15QzEBbpyhU9er0rr4i5PCWKjBIedfTl55gGk=";
-  };
-
   cmakeFlags = [
     "-DACTS_BUILD_EXAMPLES=ON"
     "-DACTS_BUILD_PLUGIN_DD4HEP=ON"
@@ -84,7 +78,6 @@ stdenv.mkDerivation (self: with self; {
     "-DACTS_USE_SYSTEM_NLOHMANN_JSON=ON"
     "-DACTS_USE_SYSTEM_PYBIND11=ON"
     "-DACTS_USE_SYSTEM_LIBS=ON"
-    "-DFETCHCONTENT_SOURCE_DIR_DFELIBS=${dfelibs}"
     "-DPython_FIND_FRAMEWORK=NEVER" # fix for missing sandboxing on GitHub actions
   ];
 
