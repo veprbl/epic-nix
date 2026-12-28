@@ -52,7 +52,7 @@ stdenv.mkDerivation rec {
   ];
 
   cmakeFlags = [
-    "-DCMAKE_CXX_STANDARD=20"
+    "-DCMAKE_CXX_STANDARD=23"
     "-DCMAKE_INSTALL_INCLUDEDIR=include"
   ];
 

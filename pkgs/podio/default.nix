@@ -69,7 +69,7 @@ stdenv.mkDerivation rec {
   '';
 
   cmakeFlags = [
-    "-DCMAKE_CXX_STANDARD=20"
+    "-DCMAKE_CXX_STANDARD=23"
     "-DUSE_EXTERNAL_CATCH2=ON"
     "-DENABLE_SIO=ON"
     "-DENABLE_RNTUPLE=ON"

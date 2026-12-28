@@ -20,7 +20,7 @@ stdenv.mkDerivation rec {
 
   cmakeFlags = [
     "-DCMAKE_POLICY_VERSION_MINIMUM=3.10"
-    "-DCMAKE_CXX_STANDARD=20"
+    "-DCMAKE_CXX_STANDARD=23"
     "-DIRT_ROOT_IO=OFF" # not needed for reconstruction
   ];
 

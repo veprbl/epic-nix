@@ -89,7 +89,7 @@ stdenv.mkDerivation rec {
     zeromq
   ];
   cmakeFlags = [
-    "-DCMAKE_CXX_STANDARD=20"
+    "-DCMAKE_CXX_STANDARD=23"
     "-DEICRECON_VERSION_FULL=${version}"
   ];
 

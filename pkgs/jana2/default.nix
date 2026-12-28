@@ -59,7 +59,7 @@ stdenv.mkDerivation rec {
   ];
 
   cmakeFlags = [
-    "-DCMAKE_CXX_STANDARD=20"
+    "-DCMAKE_CXX_STANDARD=23"
     "-DUSE_PODIO=ON"
     "-DUSE_PYTHON=ON"
     "-DUSE_ROOT=ON"

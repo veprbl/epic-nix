@@ -33,7 +33,7 @@ stdenv.mkDerivation (finalAttrs: {
   ];
 
   cmakeFlags = [
-    "-DCMAKE_CXX_STANDARD=20" # match dd4hep
+    "-DCMAKE_CXX_STANDARD=23" # match dd4hep
     "-DEPIC_VERSION_FULL=${finalAttrs.version}"
   ];
 

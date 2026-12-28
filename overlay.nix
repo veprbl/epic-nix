@@ -70,7 +70,7 @@ final: prev: with final; {
       ./pkgs/geant4/G4IonTable-multimap-lower-bound.patch
     ];
     cmakeFlags = prev.cmakeFlags ++ [
-      "-DCMAKE_CXX_STANDARD=20"
+      "-DCMAKE_CXX_STANDARD=23"
       "-DGEANT4_BUILD_TLS_MODEL=global-dynamic"
     ];
   });
@@ -111,7 +111,7 @@ final: prev: with final; {
 
   root = prev.root.overrideAttrs (self: {
     cmakeFlags = self.cmakeFlags ++ [
-      "-DCMAKE_CXX_STANDARD=20"
+      "-DCMAKE_CXX_STANDARD=23"
       "-Dssl=ON" # for Gaudi
       "-Droot7=ON" "-Dwebgui=ON" "-Dbuiltin_openui5=ON" # ROOT::ROOTGeomViewer for dd4hep
     ] ++ final.lib.optionals final.stdenv.isDarwin [

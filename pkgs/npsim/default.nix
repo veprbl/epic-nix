@@ -35,7 +35,7 @@ stdenv.mkDerivation rec {
   ];
 
   cmakeFlags = [
-    "-DCMAKE_CXX_STANDARD=20" # match dd4hep
+    "-DCMAKE_CXX_STANDARD=23" # match dd4hep
   ];
 
   # not every executable is a binary - process them manually
